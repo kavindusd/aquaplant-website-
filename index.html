@@ -340,22 +340,22 @@
               Need help choosing plants or planning a tank? Pick a date and we’ll call or message you.
             </p>
 
-            <form id="consultation-form" class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <form id="consultation-form" class="mt-5 grid w-full max-w-xs grid-cols-1 gap-3 sm:max-w-none sm:grid-cols-2">
               <input type="text" name="name" required placeholder="Your name"
-                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
               <input type="tel" name="phone" required placeholder="Phone or WhatsApp"
-                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
               <input type="date" name="date" required aria-label="Preferred date"
-                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-neutral-700 outline-none transition focus:border-blue-400" />
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-neutral-700 outline-none transition focus:border-blue-400" />
               <select name="topic" aria-label="Consultation topic"
-                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition focus:border-blue-400">
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-ink outline-none transition focus:border-blue-400">
                 <option value="New Tank Setup">New Tank Setup</option>
                 <option value="Plant Selection">Plant Selection</option>
                 <option value="Maintenance & Care">Maintenance &amp; Care</option>
                 <option value="CO2 & Accessories">CO₂ &amp; Accessories</option>
               </select>
               <button type="submit"
-                class="inline-flex items-center justify-center gap-2 rounded-[6px] bg-black px-6 py-2.5 text-[13px] font-semibold text-white shadow-md transition hover:bg-neutral-900 sm:col-span-2 sm:w-fit">
+                class="inline-flex h-[42px] w-fit items-center justify-center gap-2 rounded-[6px] bg-black px-6 text-[13px] font-semibold text-white shadow-md transition hover:bg-neutral-900 sm:col-span-2">
                 <span>Book Appointment</span>
                 <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                   stroke-linecap="round" stroke-linejoin="round">
@@ -864,16 +864,16 @@
         </div>
 
         <!-- Right: Compact Contact Form -->
-        <form id="contact-footer-form" class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:col-span-7">
+        <form id="contact-footer-form" class="grid w-full max-w-xs grid-cols-1 gap-3 sm:max-w-none sm:grid-cols-2 lg:col-span-7">
           <input type="text" name="name" required placeholder="Your name"
-            class="w-full rounded-[6px] border border-white/20 bg-white px-4 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
+            class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-4 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
           <input type="text" name="contact" required placeholder="Phone or email"
-            class="w-full rounded-[6px] border border-white/20 bg-white px-4 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
+            class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-4 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
           <div class="flex flex-col gap-3 sm:col-span-2 sm:flex-row">
             <input type="text" name="message" required placeholder="Write a short message..."
-              class="w-full flex-1 rounded-[6px] border border-white/20 bg-white px-4 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
+              class="h-[42px] w-full min-w-0 flex-1 appearance-none rounded-[6px] border border-white/20 bg-white px-4 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
             <button type="submit"
-              class="inline-flex shrink-0 items-center justify-center gap-2 rounded-[6px] bg-ink px-6 py-2.5 text-[13px] font-semibold text-white shadow-sm transition hover:bg-black">
+              class="inline-flex h-[42px] w-fit shrink-0 items-center justify-center gap-2 rounded-[6px] bg-ink px-6 text-[13px] font-semibold text-white shadow-sm transition hover:bg-black">
               <span>Send Message</span>
               <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">

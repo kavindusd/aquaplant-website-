@@ -201,6 +201,11 @@ input[type="number"] {
   -moz-appearance: textfield;
 }
 
+/* Uniform date input alignment across mobile iOS/Android browsers */
+input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+}
+
 /* Wavy primary-blue title underline with scroll-draw animation */
 .section-rule {
   width: 124px;
