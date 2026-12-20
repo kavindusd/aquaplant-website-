@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stillwater Aqua — Aquatic Plants & Aquascaping Accessories</title>
+  <meta name="description"
+    content="A modern storefront preview for pest-free submerged aquatic plants, epiphytes, foreground carpets, and minimalist aquascaping hardware." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0b1210',
+            forest: {
+              DEFAULT: '#1f5a43',
+              dark: '#153f2f',
+              soft: '#eef4f1',
+            },
+            mist: '#f5f6f4',
+            sand: '#b08d67',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body class="bg-white text-ink antialiased selection:bg-forest/15 selection:text-forest-dark">
+
+  <!-- Top Utility Bar -->
+  <div class="border-b border-neutral-100 bg-white text-[11px] text-neutral-500">
+    <div class="mx-auto flex h-8 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center gap-4">
+        <a href="#footer" class="flex items-center gap-1.5 transition hover:text-ink">
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>Contact</span>
+        </a>
+        <span class="hidden text-neutral-300 sm:inline">|</span>
+        <span class="hidden sm:inline" id="utility-location">Kandy, Sri Lanka</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#footer" aria-label="WhatsApp" class="text-[#25D366] transition hover:scale-110 hover:brightness-95">
+          <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
+            <path
+              d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.33-1.66a11.88 11.88 0 0 0 5.67 1.44h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.4Zm-8.46 18.29h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.37a9.84 9.84 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.86-9.89 9.86Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+          </svg>
+        </a>
+        <a href="#footer" aria-label="Instagram" class="text-[#E1306C] transition hover:scale-110 hover:brightness-95">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+          </svg>
+        </a>
+        <a href="#footer" aria-label="Facebook" class="text-[#1877F2] transition hover:scale-110 hover:brightness-95">
+          <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
+            <path
+              d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation -->
+  <header class="sticky top-0 z-40 border-b border-neutral-200/80 bg-white/95 backdrop-blur-md">
+    <div class="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+
+      <!-- Left: Mobile toggle + Brand Logo -->
+      <div class="flex items-center gap-3">
+        <button id="open-mobile-menu" type="button" aria-label="Open navigation menu"
+          class="inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink transition hover:bg-neutral-100 lg:hidden">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="14" y2="17" />
+          </svg>
+        </button>
+
+        <a href="./index.html" class="flex items-center gap-2.5 shrink-0">
+          <div class="flex h-9 w-9 items-center justify-center rounded-full bg-ink text-white">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3C8.5 7 6 10.2 6 13.5a6 6 0 0 0 12 0C18 10.2 15.5 7 12 3z" />
+              <path d="M12 19.5V11" />
+              <path d="M9.5 14.5 12 12l2.5 2.5" />
+            </svg>
+          </div>
+          <div class="leading-none">
+            <span class="block text-[17px] font-bold tracking-tight text-ink">Stillwater</span>
+            <span class="mt-0.5 block text-[9px] font-semibold tracking-[0.22em] text-forest">AQUASCAPING STUDIO</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Center: Desktop Nav Links -->
+      <nav aria-label="Primary" class="hidden items-center gap-7 lg:flex">
+        <a href="#hero" class="nav-link is-active">
+          Home
+        </a>
+
+        <!-- Dropdown: Aqua Plants -->
+        <div class="nav-dropdown relative">
+          <a href="./plants.html" class="nav-link">
+            <span>Aqua Plants</span>
+            <svg class="h-3.5 w-3.5 text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </a>
+          <div class="nav-dropdown-panel absolute left-0 top-full w-60 pt-2">
+            <div class="rounded-xl border border-neutral-200 bg-white p-2 shadow-xl shadow-black/5">
+              <button type="button" data-nav-filter="all"
+                class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] font-medium text-ink transition hover:bg-mist">
+                <span>All Aquatic Plants</span>
+                <span class="text-[11px] text-neutral-400">10</span>
+              </button>
+              <button type="button" data-nav-filter="foreground"
+                class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] text-neutral-700 transition hover:bg-mist hover:text-ink">
+                <span>Foreground &amp; Carpet</span>
+                <span class="text-[11px] text-neutral-400">2</span>
+              </button>
+              <button type="button" data-nav-filter="midground"
+                class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] text-neutral-700 transition hover:bg-mist hover:text-ink">
+                <span>Midground Accents</span>
+                <span class="text-[11px] text-neutral-400">4</span>
+              </button>
+              <button type="button" data-nav-filter="background"
+                class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] text-neutral-700 transition hover:bg-mist hover:text-ink">
+                <span>Background Stems</span>
+                <span class="text-[11px] text-neutral-400">4</span>
+              </button>
+              <div class="my-1.5 border-t border-neutral-100"></div>
+              <button type="button" data-nav-filter="low-tech"
+                class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] font-medium text-forest transition hover:bg-forest-soft">
+                <span>Low-Tech Friendly</span>
+                <span class="text-[10px] uppercase tracking-wider">Easy</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dropdown: Accessories -->
+        <div class="nav-dropdown relative">
+          <a href="./accessories.html" class="nav-link">
+            <span>Accessories</span>
+            <svg class="h-3.5 w-3.5 text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </a>
+          <div class="nav-dropdown-panel absolute left-0 top-full w-64 pt-2">
+            <div class="rounded-xl border border-neutral-200 bg-white p-2 shadow-xl shadow-black/5">
+              <button type="button" data-open-accessories
+                class="flex w-full flex-col rounded-lg px-3 py-2 text-left transition hover:bg-mist">
+                <span class="text-[13px] font-medium text-ink">CO₂ &amp; Glassware</span>
+                <span class="text-[11px] text-neutral-500">Diffusers, lily pipes &amp; regulators</span>
+              </button>
+              <button type="button" data-open-accessories
+                class="flex w-full flex-col rounded-lg px-3 py-2 text-left transition hover:bg-mist">
+                <span class="text-[13px] font-medium text-ink">Scaping Tools</span>
+                <span class="text-[11px] text-neutral-500">Tweezers, scissors &amp; brush kits</span>
+              </button>
+              <button type="button" data-open-accessories
+                class="flex w-full flex-col rounded-lg px-3 py-2 text-left transition hover:bg-mist">
+                <span class="text-[13px] font-medium text-ink">Substrates &amp; Nutrients</span>
+                <span class="text-[11px] text-neutral-500">Aquasoil, root tabs &amp; macros</span>
+              </button>
+              <button type="button" data-open-accessories
+                class="flex w-full flex-col rounded-lg px-3 py-2 text-left transition hover:bg-mist">
+                <span class="text-[13px] font-medium text-ink">Lighting &amp; Filters</span>
+                <span class="text-[11px] text-neutral-500">Rimless LED bars &amp; quiet filters</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <a href="#services" class="nav-link">
+          Services
+        </a>
+        <a href="#reviews" class="nav-link">
+          Reviews
+        </a>
+        <a href="#footer" class="nav-link">
+          Contact
+        </a>
+      </nav>
+
+      <!-- Right: Action Icons -->
+      <div class="flex items-center gap-1 sm:gap-2">
+        <!-- Search -->
+        <button id="open-search" type="button" aria-label="Search products"
+          class="inline-flex h-9 w-9 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 hover:text-ink">
+          <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+        </button>
+
+        <span class="hidden h-4 w-px bg-neutral-200 sm:inline-block"></span>
+
+        <!-- Wishlist -->
+        <button id="open-wishlist" type="button" aria-label="Open wishlist"
+          class="relative inline-flex h-9 w-9 items-center justify-center rounded-full text-neutral-700 transition hover:bg-neutral-100 hover:text-ink">
+          <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          </svg>
+          <span id="wishlist-count-badge"
+            class="absolute -right-0.5 -top-0.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-neutral-800 px-1 text-[10px] font-semibold text-white">0</span>
+        </button>
+
+        <span class="hidden h-4 w-px bg-neutral-200 sm:inline-block"></span>
+
+        <!-- Bag / Cart -->
+        <button id="open-cart" type="button" aria-label="Open shopping bag"
+          class="inline-flex h-9 items-center gap-2 rounded-full px-2 text-neutral-800 transition hover:bg-neutral-100">
+          <span class="relative inline-flex">
+            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span id="cart-count-badge"
+              class="absolute -right-2 -top-1.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-forest px-1 text-[10px] font-semibold text-white">0</span>
+          </span>
+          <span id="header-cart-total" class="hidden text-[12px] font-semibold tabular-nums text-ink md:inline">Rs.
+            0.00</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Announcement Service Strip -->
+  <div class="bg-[#121a17] text-white">
+    <div
+      class="mx-auto flex h-9 max-w-7xl items-center justify-center gap-2 px-4 text-[12px] font-medium tracking-wide text-white/90">
+      <svg class="h-3.5 w-3.5 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span id="announcement-text">Daily 9 AM – 8 PM · Island-wide Safe Delivery</span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- HERO BANNER (Uses ./assets/images/hero/hero-main.png, ./assets/images/hero/hero-plants.jpeg, ./assets/images/hero/hero-accessories.jpeg) -->
+    <section id="hero" class="hero-wrapper relative h-[520px] w-full overflow-hidden bg-black sm:h-[580px] lg:h-[640px]"
+      data-slide="0" data-theme="dark">
+      <!-- Stacked cross-fading hero background images (populated by JS) -->
+      <div id="hero-bg-layers" class="absolute inset-0"></div>
+
+      <!-- Adaptive scrim so copy stays effortlessly crisp on dark and light scenes -->
+      <div id="hero-scrim" class="pointer-events-none absolute inset-0 transition-opacity duration-700"></div>
+
+      <!-- Slide Copy Stage -->
+      <div
+        class="relative z-10 mx-auto flex h-full max-w-4xl items-center justify-center px-6 pb-20 text-center sm:pb-24">
+        <div id="hero-slides-container" class="relative w-full">
+          <!-- Populated by JS from AQUA_HERO_SLIDES -->
+        </div>
+      </div>
+
+      <!-- Slider Arrows -->
+      <button id="hero-prev" type="button" aria-label="Previous slide"
+        class="hero-nav-btn absolute left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border backdrop-blur-sm transition sm:left-6">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6" />
+        </svg>
+      </button>
+      <button id="hero-next" type="button" aria-label="Next slide"
+        class="hero-nav-btn absolute right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border backdrop-blur-sm transition sm:right-6">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+
+      <!-- Slider Dots (lifted neatly above organic curve) -->
+      <div id="hero-dots"
+        class="absolute bottom-14 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2.5 sm:bottom-16"></div>
+
+      <!-- Sweeping organic bottom S-curve transitioning smoothly into the white band -->
+      <svg class="pointer-events-none absolute -bottom-px inset-x-0 z-10 h-12 w-full sm:h-16 lg:h-20"
+        viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#ffffff" d="M0,38 C280,126 560,6 880,68 C1160,122 1330,72 1440,56 L1440,120 L0,120 Z" />
+      </svg>
+    </section>
+
+    <!-- Consultation Booking & 4 Service Guarantees (Subtle Botanical Pattern BG) -->
+    <section id="consultation"
+      class="relative overflow-hidden border-b border-neutral-200/80 bg-white pb-12 pt-4 sm:pb-14 sm:pt-6">
+      <!-- Subtle repeating botanical pattern background (reduced density) -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-[0.10]"
+        style="background-image: url('./assets/images/sections/pattern-botanical.png'); background-repeat: repeat; background-size: 420px 420px; background-position: center;">
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+
+          <!-- Left: Book a Consultation / Appointment Card (Deep Botanical Forest) -->
+          <div
+            class="rounded-[12px] border border-[#143b2c] bg-[#143b2c]/95 p-6 text-white shadow-lg shadow-[#143b2c]/15 backdrop-blur-sm sm:p-7 lg:col-span-7">
+            <h2 class="text-2xl font-bold tracking-tight text-white sm:text-[26px]">
+              Book a Consultation
+            </h2>
+            <div class="section-rule mt-2.5"></div>
+            <p class="mt-2.5 text-[13px] leading-relaxed text-white/80">
+              Need help choosing plants or planning a tank? Pick a date and we’ll call or message you.
+            </p>
+
+            <form id="consultation-form" class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <input type="text" name="name" required placeholder="Your name"
+                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
+              <input type="tel" name="phone" required placeholder="Phone or WhatsApp"
+                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
+              <input type="date" name="date" required aria-label="Preferred date"
+                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-neutral-700 outline-none transition focus:border-blue-400" />
+              <select name="topic" aria-label="Consultation topic"
+                class="w-full rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition focus:border-blue-400">
+                <option value="New Tank Setup">New Tank Setup</option>
+                <option value="Plant Selection">Plant Selection</option>
+                <option value="Maintenance & Care">Maintenance &amp; Care</option>
+                <option value="CO2 & Accessories">CO₂ &amp; Accessories</option>
+              </select>
+              <button type="submit"
+                class="inline-flex items-center justify-center gap-2 rounded-[6px] bg-black px-6 py-2.5 text-[13px] font-semibold text-white shadow-md transition hover:bg-neutral-900 sm:col-span-2 sm:w-fit">
+                <span>Book Appointment</span>
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <!-- Right: 4 Service Guarantees Vertical List (Soft Sage Mist) -->
+          <div
+            class="divide-y divide-[#1f5a43]/15 rounded-[12px] border border-[#1f5a43]/20 bg-[#eef4f1]/95 px-5 py-1 shadow-lg shadow-[#1f5a43]/10 backdrop-blur-sm sm:px-6 lg:col-span-5">
+
+            <!-- 1: Live Arrival -->
+            <div class="group flex items-center gap-4 py-4">
+              <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1b5e44] text-white shadow-sm shadow-[#1b5e44]/20 ring-4 ring-[#1b5e44]/[0.08] transition duration-300 group-hover:scale-105">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[14px] font-bold leading-tight tracking-tight text-ink sm:text-[15px]">Live Arrival</h3>
+                <p class="mt-0.5 text-[12px] text-neutral-500">Healthy plants, guaranteed.</p>
+              </div>
+            </div>
+
+            <!-- 2: Cash on Delivery -->
+            <div class="group flex items-center gap-4 py-4">
+              <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#165360] text-white shadow-sm shadow-[#165360]/20 ring-4 ring-[#165360]/[0.08] transition duration-300 group-hover:scale-105">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="12" x="2" y="6" rx="2" />
+                  <circle cx="12" cy="12" r="2.5" />
+                  <path d="M6 12h.01M18 12h.01" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[14px] font-bold leading-tight tracking-tight text-ink sm:text-[15px]">Cash on Delivery
+                </h3>
+                <p class="mt-0.5 text-[12px] text-neutral-500">Pay when it arrives.</p>
+              </div>
+            </div>
+
+            <!-- 3: Fast Delivery -->
+            <div class="group flex items-center gap-4 py-4">
+              <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1e3a5f] text-white shadow-sm shadow-[#1e3a5f]/20 ring-4 ring-[#1e3a5f]/[0.08] transition duration-300 group-hover:scale-105">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 18H3c-.6 0-1-.4-1-1V7c0-.6.4-1 1-1h10c.6 0 1 .4 1 1v11" />
+                  <path d="M14 9h4l4 4v4c0 .6-.4 1-1 1h-2" />
+                  <circle cx="7" cy="18" r="2" />
+                  <path d="M15 18H9" />
+                  <circle cx="17" cy="18" r="2" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[14px] font-bold leading-tight tracking-tight text-ink sm:text-[15px]">Fast Delivery
+                </h3>
+                <p class="mt-0.5 text-[12px] text-neutral-500">Quick, safe packing.</p>
+              </div>
+            </div>
+
+            <!-- 4: Pest & Algae Free -->
+            <div class="group flex items-center gap-4 py-4">
+              <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#5c4632] text-white shadow-sm shadow-[#5c4632]/20 ring-4 ring-[#5c4632]/[0.08] transition duration-300 group-hover:scale-105">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-[14px] font-bold leading-tight tracking-tight text-ink sm:text-[15px]">Pest &amp; Algae
+                  Free</h3>
+                <p class="mt-0.5 text-[12px] text-neutral-500">Clean and fish-safe.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Expanded About Us Block (Shares the same botanical pattern background) -->
+        <div id="about" class="mt-12 border-t border-[#1f5a43]/15 pt-12 sm:mt-14 sm:pt-14">
+          <div class="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+
+            <!-- Left: Tank Image (Plump river-pebble blob shape, slightly smaller) -->
+            <div class="mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-[400px]">
+              <div class="organic-tank-shape overflow-hidden bg-white shadow-xl shadow-black/[0.09]">
+                <img src="./assets/images/sections/about-tank.jpeg" alt="Rimless planted aquarium with driftwood and lush green carpet"
+                  loading="lazy" decoding="async" class="aspect-[5/4] w-full object-cover" />
+              </div>
+            </div>
+
+            <!-- Right: About Us Copy (Directly on section pattern background, no white card box) -->
+            <div class="py-2 lg:col-span-7 lg:pl-4">
+              <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-[32px]">
+                About Stillwater Aqua
+              </h2>
+              <div class="section-rule mt-3"></div>
+              <p class="mt-4 text-[14px] leading-relaxed text-neutral-700 sm:text-[15px]">
+                Based in Kandy, Sri Lanka, we grow clean, healthy aquatic plants and stock simple tank essentials for
+                both beginners and experienced hobbyists. Every order is freshly trimmed and carefully packed so your
+                plants arrive ready to grow.
+              </p>
+
+              <div class="mt-6 grid grid-cols-3 gap-4 border-t border-[#1f5a43]/15 pt-5 text-center sm:text-left">
+                <div>
+                  <span class="block text-xl font-bold text-[#1b5e44] sm:text-2xl">100%</span>
+                  <span class="text-[11px] font-medium text-neutral-600">Pest-Free Plants</span>
+                </div>
+                <div>
+                  <span class="block text-xl font-bold text-[#165360] sm:text-2xl">10+</span>
+                  <span class="text-[11px] font-medium text-neutral-600">Plant Varieties</span>
+                </div>
+                <div>
+                  <span class="block text-xl font-bold text-[#1e3a5f] sm:text-2xl">Kandy</span>
+                  <span class="text-[11px] font-medium text-neutral-600">Safe Delivery</span>
+                </div>
+              </div>
+
+              <div class="mt-6 flex flex-wrap items-center gap-3">
+                <a href="./plants.html"
+                  class="inline-flex items-center gap-2 rounded-[6px] bg-ink px-6 py-2.5 text-[13px] font-semibold text-white shadow-sm transition hover:bg-forest">
+                  <span>Explore Plants</span>
+                  <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="./services.html"
+                  class="inline-flex items-center rounded-[6px] border border-neutral-300 bg-white px-5 py-2.5 text-[13px] font-semibold text-ink transition hover:border-ink">
+                  Our Services
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Two-Column Category Split (Inspired by Reference 2) -->
+    <section id="categories" class="bg-mist py-12 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <!-- Section Heading -->
+        <div class="mb-9 flex flex-col items-center text-center sm:mb-11">
+          <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-[32px]">
+            Shop by Category
+          </h2>
+          <div class="section-rule mt-3.5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+
+          <!-- Category 1: Aquatic Plants -->
+          <div
+            class="category-card organic-cat-left group relative mx-auto aspect-[5/4] w-full max-w-md overflow-hidden bg-[#eceee9] shadow-lg shadow-black/[0.07] md:max-w-none lg:aspect-[6/5]">
+            <img src="./assets/images/sections/category-plants.jpeg" alt="Fresh aquatic plants in rimless cube aquarium" loading="lazy" decoding="async"
+              class="category-card-img h-full w-full object-cover object-[50%_28%]" />
+
+            <!-- Solid Water-Wave Foreground Overlay (Bottom Half) -->
+            <div class="absolute inset-x-0 bottom-0 h-[46%] bg-[#143b2c]">
+              <!-- Secondary translucent back wave -->
+              <svg
+                class="wave-back pointer-events-none absolute -left-[6%] bottom-full -mb-px h-14 w-[112%] max-w-none sm:h-16"
+                viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#1f5a43" fill-opacity="0.55"
+                  d="M0,46 C180,104 340,6 540,42 C740,78 900,14 1110,48 C1260,72 1360,30 1440,36 L1440,120 L0,120 Z" />
+              </svg>
+              <!-- Primary solid wave crest -->
+              <svg
+                class="wave-front pointer-events-none absolute -left-[4%] bottom-full -mb-px h-11 w-[108%] max-w-none sm:h-14"
+                viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#143b2c"
+                  d="M0,62 C190,10 390,112 620,66 C850,20 1050,106 1270,54 C1355,34 1405,46 1440,56 L1440,120 L0,120 Z" />
+              </svg>
+
+              <!-- Simple Overlay Copy -->
+              <div
+                class="relative z-10 flex h-full flex-col items-center justify-center px-10 pb-8 text-center text-white sm:pb-10">
+                <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">Aquatic Plants</h2>
+                <button type="button" data-nav-filter="all"
+                  class="mt-3.5 inline-flex items-center gap-2 rounded-[6px] bg-white px-6 py-2.5 text-[12px] font-semibold tracking-wide text-[#143b2c] shadow-md transition hover:bg-emerald-50">
+                  <span>Shop Plants</span>
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Accessories & Products -->
+          <div
+            class="category-card organic-cat-right group relative mx-auto aspect-[5/4] w-full max-w-md overflow-hidden bg-[#e7e8e6] shadow-lg shadow-black/[0.07] md:max-w-none lg:aspect-[6/5]">
+            <img src="./assets/images/sections/category-accessories.jpeg"
+              alt="Aquascaping accessories including CO2 cylinder, lily pipe, tweezers and fertilizer" loading="lazy"
+              decoding="async" class="category-card-img h-full w-full object-cover object-[50%_28%]" />
+
+            <!-- Solid Water-Wave Foreground Overlay (Bottom Half) -->
+            <div class="absolute inset-x-0 bottom-0 h-[46%] bg-[#13201d]">
+              <!-- Secondary translucent back wave -->
+              <svg
+                class="wave-back pointer-events-none absolute -left-[6%] bottom-full -mb-px h-14 w-[112%] max-w-none sm:h-16"
+                viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#244f42" fill-opacity="0.55"
+                  d="M0,58 C200,8 390,100 610,54 C830,8 1030,96 1250,48 C1340,28 1400,44 1440,50 L1440,120 L0,120 Z" />
+              </svg>
+              <!-- Primary solid wave crest -->
+              <svg
+                class="wave-front pointer-events-none absolute -left-[4%] bottom-full -mb-px h-11 w-[108%] max-w-none sm:h-14"
+                viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+                <path fill="#13201d"
+                  d="M0,54 C210,106 420,16 650,62 C880,108 1090,18 1300,64 C1370,78 1410,68 1440,58 L1440,120 L0,120 Z" />
+              </svg>
+
+              <!-- Simple Overlay Copy -->
+              <div
+                class="relative z-10 flex h-full flex-col items-center justify-center px-10 pb-8 text-center text-white sm:pb-10">
+                <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">Accessories &amp; Products</h2>
+                <button type="button" data-open-accessories
+                  class="mt-3.5 inline-flex items-center gap-2 rounded-[6px] bg-white px-6 py-2.5 text-[12px] font-semibold tracking-wide text-[#13201d] shadow-md transition hover:bg-emerald-50">
+                  <span>Explore Gear</span>
+                  <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- Popular Picks: Plants (4 Curated Items) -->
+    <section id="popular-plants" class="bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Heading -->
+        <div class="flex flex-col items-center text-center">
+          <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-[32px]">
+            Popular Plants
+          </h2>
+          <div class="section-rule mt-3.5"></div>
+          <p class="mt-3.5 max-w-lg text-[13px] leading-relaxed text-neutral-500 sm:text-[14px]">
+            Hand-picked favorites customers love for healthy, lush planted tanks.
+          </p>
+        </div>
+
+        <!-- 4-Card Row (extra top/bottom spacing for floating pedestal silhouette) -->
+        <div id="popular-plants-grid" class="mt-16 grid grid-cols-2 gap-x-5 gap-y-16 sm:gap-x-7 lg:grid-cols-4">
+          <!-- Populated by js/app.js (4 popularPick plants) -->
+        </div>
+
+        <div class="mt-14 flex justify-center">
+          <a href="./plants.html"
+            class="inline-flex items-center gap-2 rounded-[6px] border border-neutral-300 bg-white px-7 py-2.5 text-[13px] font-semibold text-ink transition hover:border-ink hover:bg-ink hover:text-white">
+            <span>View All Plants</span>
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Popular Picks: Accessories (4 Curated Items) -->
+    <section id="popular-accessories" class="border-t border-neutral-200/80 bg-mist py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Heading -->
+        <div class="flex flex-col items-center text-center">
+          <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-[32px]">
+            Popular Accessories
+          </h2>
+          <div class="section-rule mt-3.5"></div>
+          <p class="mt-3.5 max-w-lg text-[13px] leading-relaxed text-neutral-500 sm:text-[14px]">
+            Everyday essentials for clean water, easy trimming, and strong plant growth.
+          </p>
+        </div>
+
+        <!-- 4-Card Row (extra top/bottom spacing for floating pedestal silhouette) -->
+        <div id="popular-accessories-grid" class="mt-16 grid grid-cols-2 gap-x-5 gap-y-16 sm:gap-x-7 lg:grid-cols-4">
+          <!-- Populated by js/app.js (4 popularPick accessories) -->
+        </div>
+
+        <div class="mt-14 flex justify-center">
+          <a href="./accessories.html"
+            class="inline-flex items-center gap-2 rounded-[6px] border border-neutral-300 bg-white px-7 py-2.5 text-[13px] font-semibold text-ink transition hover:border-ink hover:bg-ink hover:text-white">
+            <span>View All Accessories</span>
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Services Hook Banner (Uses ./assets/images/sections/services-bg.jpeg as full-bleed background) -->
+    <section id="services" class="relative overflow-hidden bg-ink py-20 sm:py-28">
+      <img src="./assets/images/sections/services-bg.jpeg" alt="Aquascaper planting and maintaining a rimless planted aquarium" loading="lazy"
+        decoding="async" class="absolute inset-0 h-full w-full object-cover object-[72%_25%]" />
+      <!-- Smooth directional dark gradient so left copy is razor sharp while the aquascaper & tank shine -->
+      <div class="pointer-events-none absolute inset-0"
+        style="background: linear-gradient(95deg, rgba(11,18,16,0.92) 0%, rgba(11,18,16,0.72) 45%, rgba(11,18,16,0.22) 100%);">
+      </div>
+      <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/45 to-transparent">
+      </div>
+
+      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-xl text-white">
+          <h2 class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-[44px]">
+            Need Help With Your <span
+              class="font-serif text-[40px] font-normal italic text-blue-300 sm:text-[50px]">Tank?</span>
+          </h2>
+          <div class="section-rule mt-4"></div>
+          <p class="mt-5 text-[15px] leading-relaxed text-white/85 sm:text-[16px]">
+            From setting up a brand new planted aquarium to regular cleaning and plant trimming, we take care of it for
+            you.
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-2.5 text-[12px] font-medium text-white/90">
+            <span class="rounded-[6px] border border-white/25 bg-white/10 px-3.5 py-1.5 backdrop-blur-sm">Tank
+              Setup</span>
+            <span class="rounded-[6px] border border-white/25 bg-white/10 px-3.5 py-1.5 backdrop-blur-sm">Cleaning &amp;
+              Care</span>
+            <span class="rounded-[6px] border border-white/25 bg-white/10 px-3.5 py-1.5 backdrop-blur-sm">Plant
+              Trimming</span>
+          </div>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="./services.html"
+              class="inline-flex items-center gap-2 rounded-[6px] bg-white px-7 py-3 text-[13px] font-semibold text-ink shadow-lg transition hover:bg-blue-50">
+              <span>View Services</span>
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Carousel (Reference Organic Blob Split Layout with Pattern BG) -->
+    <section id="reviews" class="relative overflow-hidden bg-white py-16 sm:py-24">
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 opacity-[0.10]"
+        style="background-image: url('./assets/images/sections/pattern-botanical.png'); background-repeat: repeat; background-size: 420px 420px; background-position: center;"
+      ></div>
+      <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+
+          <!-- Left: Organic Pebble/Blob Review Testimonial -->
+          <div class="relative flex justify-center lg:col-span-7">
+            <!-- Subtle floating companion pebble accent (reference silhouette) -->
+            <span aria-hidden="true"
+              class="review-blob-dot pointer-events-none absolute -top-4 right-10 hidden h-12 w-16 bg-[#efeae5] sm:block lg:right-14"></span>
+            <div
+              class="review-blob relative flex min-h-[300px] w-full max-w-[540px] flex-col items-center justify-center bg-[#faf7f5] px-8 py-12 text-center shadow-[0_12px_36px_-18px_rgba(11,18,16,0.12)] sm:px-14 sm:py-14">
+              <div id="review-card-stage" class="review-stage">
+                <!-- Populated by js/app.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Heading, Summary, Write Review & Carousel Controls -->
+          <div class="flex flex-col items-center text-center lg:col-span-5 lg:items-start lg:text-left">
+            <h2 class="text-2xl font-bold tracking-tight text-ink sm:text-[32px] lg:leading-tight">
+              Reviews For Our Plants &amp; Service
+            </h2>
+            <div class="section-rule mt-3.5"></div>
+
+            <!-- Overall Rating Summary -->
+            <div class="mt-6 flex items-center gap-2">
+              <!-- Official colored Facebook badge -->
+              <span
+                class="inline-flex h-6 w-6 items-center justify-center rounded-[5px] bg-[#1877F2] text-white shadow-sm"
+                aria-label="Facebook">
+                <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24">
+                  <path
+                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                </svg>
+              </span>
+              <!-- Official multicolor Google G icon -->
+              <span
+                class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-neutral-200"
+                aria-label="Google">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24">
+                  <path fill="#4285F4"
+                    d="M23.49 12.27c0-.85-.08-1.67-.22-2.46H12v4.66h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.82z" />
+                  <path fill="#34A853"
+                    d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.44 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.28v3.11A12 12 0 0 0 12 24z" />
+                  <path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58V6.6H1.28a12 12 0 0 0 0 10.8l4-3.11z" />
+                  <path fill="#EA4335"
+                    d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.28 6.6l4 3.11c.95-2.84 3.6-4.95 6.72-4.95z" />
+                </svg>
+              </span>
+              <span class="text-[14px] font-semibold text-ink">Overall Rating</span>
+            </div>
+            <div class="mt-2 flex items-center gap-2">
+              <span id="review-avg-score" class="text-[15px] font-bold text-ink">5.0</span>
+              <div class="flex items-center gap-0.5 text-amber-400" aria-label="5 out of 5 stars">
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+                <svg class="h-4 w-4 fill-current" viewBox="0 0 20 20">
+                  <path
+                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+              </div>
+              <span id="review-count-label" class="text-[12px] text-neutral-500">Based on 4 sample reviews</span>
+            </div>
+
+            <button id="open-review-modal" type="button"
+              class="mt-6 rounded-[6px] bg-[#2f6fed] px-5 py-2.5 text-[12px] font-semibold text-white shadow-sm transition hover:bg-[#235bd0]">
+              Write a Review
+            </button>
+
+            <!-- Prev/Next Arrows & Pagination Dots -->
+            <div class="mt-8 flex items-center gap-3">
+              <button id="review-prev" type="button" aria-label="Previous review"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 shadow-sm transition hover:border-ink hover:text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
+              </button>
+              <button id="review-next" type="button" aria-label="Next review"
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-600 shadow-sm transition hover:border-ink hover:text-ink">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+              <div id="review-dots" class="ml-2 flex items-center gap-2"></div>
+            </div>
+          </div>
+
+        </div>
+
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer (Reference Pre-Footer Bar + Clean Multi-Column Grid) -->
+  <footer id="footer" class="bg-ink text-neutral-300">
+    <!-- Horizontal Pre-Footer Contact Form + WhatsApp Channel -->
+    <div class="bg-forest">
+      <div class="mx-auto grid max-w-7xl items-center gap-8 px-4 py-10 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
+
+        <!-- Left: Heading & WhatsApp Channel Button -->
+        <div class="lg:col-span-5">
+          <h3 class="text-2xl font-bold tracking-tight text-white">Get in Touch</h3>
+          <p class="mt-2 max-w-md text-[13px] leading-relaxed text-white/85">
+            Have a question about plants, gear, or an order? Send us a quick message or follow our updates on WhatsApp.
+          </p>
+          <a href="https://whatsapp.com/channel/example" target="_blank" rel="noopener noreferrer"
+            class="mt-5 inline-flex items-center gap-2.5 rounded-[6px] bg-[#25D366] px-5 py-2.5 text-[13px] font-semibold text-[#052912] shadow-md transition hover:bg-[#1ebe5b]">
+            <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.33-1.66a11.88 11.88 0 0 0 5.67 1.44h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.4Zm-8.46 18.29h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.37a9.84 9.84 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.86-9.89 9.86Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span>Join WhatsApp Channel</span>
+          </a>
+        </div>
+
+        <!-- Right: Compact Contact Form -->
+        <form id="contact-footer-form" class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:col-span-7">
+          <input type="text" name="name" required placeholder="Your name"
+            class="w-full rounded-[6px] border border-white/20 bg-white px-4 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
+          <input type="text" name="contact" required placeholder="Phone or email"
+            class="w-full rounded-[6px] border border-white/20 bg-white px-4 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
+          <div class="flex flex-col gap-3 sm:col-span-2 sm:flex-row">
+            <input type="text" name="message" required placeholder="Write a short message..."
+              class="w-full flex-1 rounded-[6px] border border-white/20 bg-white px-4 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-emerald-300" />
+            <button type="submit"
+              class="inline-flex shrink-0 items-center justify-center gap-2 rounded-[6px] bg-ink px-6 py-2.5 text-[13px] font-semibold text-white shadow-sm transition hover:bg-black">
+              <span>Send Message</span>
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Brand Column -->
+        <div>
+          <div class="flex items-center gap-2.5">
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-forest text-white">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3C8.5 7 6 10.2 6 13.5a6 6 0 0 0 12 0C18 10.2 15.5 7 12 3z" />
+                <path d="M12 19.5V11" />
+                <path d="M9.5 14.5 12 12l2.5 2.5" />
+              </svg>
+            </div>
+            <div class="leading-none">
+              <span class="block text-[17px] font-bold text-white">Stillwater</span>
+              <span class="mt-0.5 block text-[9px] font-semibold tracking-[0.22em] text-emerald-400">AQUASCAPING
+                STUDIO</span>
+            </div>
+          </div>
+          <p class="mt-4 text-[13px] leading-relaxed text-neutral-400">
+            Frontend storefront preview showcasing studio-grown aquatic plants, curated layout zones, and modern
+            aquascaping essentials.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-[12px] font-semibold uppercase tracking-[0.18em] text-white">Shop</h3>
+          <ul class="mt-4 space-y-2.5 text-[13px]">
+            <li><button type="button" data-nav-filter="all" class="transition hover:text-white">All Aquatic
+                Plants</button></li>
+            <li><button type="button" data-nav-filter="foreground" class="transition hover:text-white">Foreground
+                Carpets</button></li>
+            <li><button type="button" data-nav-filter="midground" class="transition hover:text-white">Midground
+                Accents</button></li>
+            <li><button type="button" data-nav-filter="low-tech" class="transition hover:text-white">Low-Tech
+                Picks</button></li>
+            <li><button type="button" data-open-accessories class="transition hover:text-white">Accessories &amp;
+                CO₂</button></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h3 class="text-[12px] font-semibold uppercase tracking-[0.18em] text-white">Studio Contact</h3>
+          <ul class="mt-4 space-y-2.5 text-[13px] text-neutral-400">
+            <li>Kandy, Sri Lanka</li>
+            <li>+94 77 000 0000</li>
+            <li>hello@stillwateraqua.example</li>
+            <li>Mon – Sun, 9:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div
+        class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-[11px] text-neutral-500 sm:flex-row">
+        <p>© <span id="footer-year">2026</span> Stillwater Aqua. Demo storefront preview built by AxonStudio</p>
+        <div class="flex items-center gap-4">
+          <p>Sample copy &amp; pricing shown for customer showcase only.</p>
+          <span class="text-white/20">·</span>
+          <a href="./admin.html" class="font-medium text-neutral-300 underline decoration-white/25 underline-offset-4 transition hover:text-white hover:decoration-white">Admin Panel</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button id="back-to-top" type="button" aria-label="Back to top"
+    class="fixed bottom-6 right-6 z-30 flex h-11 w-11 items-center justify-center rounded-full border border-neutral-300 bg-white text-ink shadow-lg transition hover:border-ink hover:bg-ink hover:text-white">
+    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6" />
+    </svg>
+  </button>
+
+  <!-- ==================== OVERLAYS & DRAWERS ==================== -->
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu-drawer" class="drawer-backdrop fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px]">
+    <div class="mobile-drawer-panel flex h-full w-[82%] max-w-xs flex-col bg-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-neutral-100 px-5 py-4">
+        <span class="text-[15px] font-bold tracking-tight text-ink">Stillwater Menu</span>
+        <button type="button" data-close-overlay="mobile-menu-drawer"
+          class="rounded-full p-1.5 text-neutral-500 hover:bg-neutral-100 hover:text-ink" aria-label="Close menu">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <nav class="flex-1 space-y-1 overflow-y-auto p-4 text-[14px] font-medium">
+        <a href="#hero" data-close-overlay="mobile-menu-drawer"
+          class="block rounded-xl px-3.5 py-2.5 text-ink hover:bg-mist">Home</a>
+        <button type="button" data-nav-filter="all" data-close-overlay="mobile-menu-drawer"
+          class="block w-full rounded-xl px-3.5 py-2.5 text-left text-neutral-700 hover:bg-mist">All Aqua
+          Plants</button>
+        <button type="button" data-nav-filter="foreground" data-close-overlay="mobile-menu-drawer"
+          class="block w-full rounded-xl px-3.5 py-2.5 text-left text-neutral-700 hover:bg-mist">Foreground &amp;
+          Carpet</button>
+        <button type="button" data-nav-filter="midground" data-close-overlay="mobile-menu-drawer"
+          class="block w-full rounded-xl px-3.5 py-2.5 text-left text-neutral-700 hover:bg-mist">Midground
+          Accents</button>
+        <button type="button" data-nav-filter="background" data-close-overlay="mobile-menu-drawer"
+          class="block w-full rounded-xl px-3.5 py-2.5 text-left text-neutral-700 hover:bg-mist">Background
+          Stems</button>
+        <button type="button" data-nav-filter="low-tech" data-close-overlay="mobile-menu-drawer"
+          class="block w-full rounded-xl px-3.5 py-2.5 text-left font-semibold text-forest hover:bg-forest-soft">Low-Tech
+          Easy Picks</button>
+        <div class="my-2 border-t border-neutral-100"></div>
+        <button type="button" data-open-accessories data-close-overlay="mobile-menu-drawer"
+          class="block w-full rounded-xl px-3.5 py-2.5 text-left text-neutral-700 hover:bg-mist">Accessories &amp;
+          Gear</button>
+        <a href="./services.html" data-close-overlay="mobile-menu-drawer"
+          class="block rounded-xl px-3.5 py-2.5 text-neutral-700 hover:bg-mist">Services</a>
+        <a href="#reviews" data-close-overlay="mobile-menu-drawer"
+          class="block rounded-xl px-3.5 py-2.5 text-neutral-700 hover:bg-mist">Reviews</a>
+        <a href="#footer" data-close-overlay="mobile-menu-drawer"
+          class="block rounded-xl px-3.5 py-2.5 text-neutral-700 hover:bg-mist">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Search Overlay Modal -->
+  <div id="search-modal"
+    class="drawer-backdrop fixed inset-0 z-50 flex items-start justify-center bg-black/50 p-4 pt-16 backdrop-blur-[2px] sm:pt-24">
+    <div class="modal-panel w-full max-w-2xl overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl">
+      <div class="flex items-center gap-3 border-b border-neutral-100 px-5 py-4">
+        <svg class="h-5 w-5 text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input id="search-input" type="text"
+          placeholder="Search plants by name, placement, or difficulty (e.g. Monte Carlo, low-tech)..."
+          class="w-full bg-transparent text-[14px] text-ink placeholder:text-neutral-400 outline-none" />
+        <button type="button" data-close-overlay="search-modal"
+          class="rounded-full p-1 text-neutral-400 hover:bg-neutral-100 hover:text-ink" aria-label="Close search">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="search-results" class="thin-scroll max-h-[60vh] overflow-y-auto p-3"></div>
+    </div>
+  </div>
+
+  <!-- Slide-out Cart Drawer -->
+  <div id="cart-drawer" class="drawer-backdrop fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px]">
+    <div class="drawer-panel ml-auto flex h-full w-full max-w-md flex-col bg-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-neutral-100 px-6 py-4">
+        <div>
+          <h2 class="text-[16px] font-bold text-ink">Shopping Bag</h2>
+          <p id="cart-drawer-subtitle" class="text-[12px] text-neutral-500">0 items selected</p>
+        </div>
+        <button type="button" data-close-overlay="cart-drawer"
+          class="rounded-full p-1.5 text-neutral-500 hover:bg-neutral-100 hover:text-ink"
+          aria-label="Close shopping bag">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Free shipping progress -->
+      <div class="border-b border-neutral-100 bg-mist px-6 py-3">
+        <p id="shipping-progress-text" class="text-[12px] text-neutral-600"></p>
+        <div class="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-neutral-200">
+          <div id="shipping-progress-bar" class="h-full rounded-full bg-forest transition-all duration-300"
+            style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div id="cart-items-container" class="thin-scroll flex-1 overflow-y-auto px-6 py-4"></div>
+
+      <div class="border-t border-neutral-200 bg-white px-6 py-5">
+        <div class="flex items-center justify-between text-[14px]">
+          <span class="font-medium text-neutral-600">Subtotal</span>
+          <span id="cart-subtotal-value" class="text-[16px] font-bold tabular-nums text-ink">Rs. 0.00</span>
+        </div>
+        <p class="mt-1 text-[11px] text-neutral-400">Shipping calculated at checkout. Preview demo only.</p>
+        <button id="checkout-demo-btn" type="button"
+          class="mt-4 w-full rounded-full bg-ink py-3 text-[13px] font-semibold text-white transition hover:bg-forest">
+          Proceed to Checkout (Demo)
+        </button>
+        <button id="clear-cart-btn" type="button"
+          class="mt-2 w-full py-1.5 text-[12px] font-medium text-neutral-400 transition hover:text-ink">
+          Clear bag
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-out Wishlist Drawer -->
+  <div id="wishlist-drawer" class="drawer-backdrop fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px]">
+    <div class="drawer-panel ml-auto flex h-full w-full max-w-md flex-col bg-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-neutral-100 px-6 py-4">
+        <div>
+          <h2 class="text-[16px] font-bold text-ink">Saved Wishlist</h2>
+          <p id="wishlist-drawer-subtitle" class="text-[12px] text-neutral-500">0 saved plants</p>
+        </div>
+        <button type="button" data-close-overlay="wishlist-drawer"
+          class="rounded-full p-1.5 text-neutral-500 hover:bg-neutral-100 hover:text-ink" aria-label="Close wishlist">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="wishlist-items-container" class="thin-scroll flex-1 overflow-y-auto px-6 py-4"></div>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal"
+    class="drawer-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]">
+    <div id="quick-view-content"
+      class="modal-panel thin-scroll relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-2xl bg-white shadow-2xl">
+      <!-- Populated dynamically -->
+    </div>
+  </div>
+
+  <!-- Accessories Preview Modal -->
+  <div id="accessories-modal"
+    class="drawer-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]">
+    <div class="modal-panel w-full max-w-xl overflow-hidden rounded-2xl bg-white shadow-2xl">
+      <div class="relative h-44 overflow-hidden bg-[#e7e8e6]">
+        <img src="./assets/images/sections/category-accessories.jpeg" alt="Aquascaping gear collection" class="h-full w-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent"></div>
+        <button type="button" data-close-overlay="accessories-modal"
+          class="absolute right-4 top-4 rounded-full bg-black/40 p-1.5 text-white backdrop-blur-sm hover:bg-black/60"
+          aria-label="Close accessories modal">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="absolute bottom-4 left-6 right-6 text-white">
+          <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-emerald-300">Coming Next</span>
+          <h3 class="mt-0.5 text-xl font-bold">Accessories &amp; Equipment</h3>
+        </div>
+      </div>
+      <div class="p-6">
+        <p class="text-[13px] leading-relaxed text-neutral-600">
+          This preview highlights the live aquatic plant catalog first. The accessories module is ready to plug in
+          product photos and pricing whenever you’re ready.
+        </p>
+        <div id="accessories-list" class="mt-5 divide-y divide-neutral-100 rounded-xl border border-neutral-200"></div>
+        <div class="mt-6 flex justify-end">
+          <button type="button" data-close-overlay="accessories-modal"
+            class="rounded-full bg-ink px-6 py-2.5 text-[12px] font-semibold text-white transition hover:bg-forest">
+            Got it
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Write a Review Modal -->
+  <div id="review-modal"
+    class="drawer-backdrop fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]">
+    <div class="modal-panel w-full max-w-md rounded-2xl bg-white p-6 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-[17px] font-bold text-ink">Share a Review (Preview)</h3>
+        <button type="button" data-close-overlay="review-modal"
+          class="rounded-full p-1 text-neutral-400 hover:bg-neutral-100 hover:text-ink" aria-label="Close review modal">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p class="mt-1 text-[12px] text-neutral-500">Test the review flow—new entries appear right in the carousel above.
+      </p>
+
+      <form id="review-form" class="mt-5 space-y-4">
+        <div>
+          <label class="block text-[12px] font-semibold text-ink">Your Name</label>
+          <input id="review-author-input" type="text" required placeholder="e.g. Kasun Silva"
+            class="mt-1 w-full rounded-xl border border-neutral-200 px-3.5 py-2.5 text-[13px] outline-none focus:border-forest" />
+        </div>
+        <div>
+          <label class="block text-[12px] font-semibold text-ink">City (Optional)</label>
+          <input id="review-location-input" type="text" placeholder="e.g. Colombo"
+            class="mt-1 w-full rounded-xl border border-neutral-200 px-3.5 py-2.5 text-[13px] outline-none focus:border-forest" />
+        </div>
+        <div>
+          <label class="block text-[12px] font-semibold text-ink">Rating</label>
+          <div id="star-picker" class="mt-1.5 flex items-center gap-1"></div>
+        </div>
+        <div>
+          <label class="block text-[12px] font-semibold text-ink">Experience</label>
+          <textarea id="review-text-input" rows="3" required placeholder="How did the plants arrive?"
+            class="mt-1 w-full resize-none rounded-xl border border-neutral-200 px-3.5 py-2.5 text-[13px] outline-none focus:border-forest"></textarea>
+        </div>
+        <button type="submit"
+          class="w-full rounded-full bg-ink py-2.5 text-[13px] font-semibold text-white transition hover:bg-forest">
+          Post Review
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+
+</html>

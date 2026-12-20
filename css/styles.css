@@ -1,0 +1,418 @@
+/* Custom polish & subtle motion for Stillwater Aqua */
+
+:root {
+  --brand-ink: #0b1210;
+  --brand-forest: #1f5a43;
+  --brand-forest-dark: #153f2f;
+  --brand-mist: #f5f6f4;
+  --brand-sand: #b08d67;
+  --brand-border: #e6e8e4;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-serif-display {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+/* Hero slide transitions */
+.hero-slide {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.hero-bg-layer {
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 0.85s ease, transform 6.5s ease-out;
+}
+
+.hero-bg-layer.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Adaptive hero arrow buttons & scrims */
+.hero-wrapper[data-theme="dark"] #hero-scrim {
+  background: radial-gradient(ellipse at center 42%, rgba(0, 0, 0, 0.44) 0%, rgba(0, 0, 0, 0.14) 55%, rgba(0, 0, 0, 0.34) 100%);
+}
+
+.hero-wrapper[data-theme="light"] #hero-scrim {
+  background: radial-gradient(ellipse at center 38%, rgba(255, 255, 255, 0.46) 0%, rgba(255, 255, 255, 0.12) 55%, rgba(255, 255, 255, 0) 100%);
+}
+
+.hero-wrapper[data-theme="dark"] .hero-nav-btn {
+  border-color: rgba(255, 255, 255, 0.2);
+  background-color: rgba(0, 0, 0, 0.32);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.hero-wrapper[data-theme="dark"] .hero-nav-btn:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(0, 0, 0, 0.58);
+  color: #ffffff;
+}
+
+.hero-wrapper[data-theme="light"] .hero-nav-btn {
+  border-color: rgba(11, 18, 16, 0.15);
+  background-color: rgba(255, 255, 255, 0.65);
+  color: #0b1210;
+}
+
+.hero-wrapper[data-theme="light"] .hero-nav-btn:hover {
+  border-color: rgba(11, 18, 16, 0.45);
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #0b1210;
+}
+
+/* Card hover zoom */
+.product-card-img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .product-card-img {
+  transform: scale(1.045);
+}
+
+/* Category split card zoom & calm water wave drift */
+.category-card-img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.category-card:hover .category-card-img {
+  transform: scale(1.04);
+}
+
+.wave-front,
+.wave-back {
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.category-card:hover .wave-front {
+  transform: translateX(1.8%);
+}
+
+.category-card:hover .wave-back {
+  transform: translateX(-2.4%);
+}
+
+/* Desktop dropdown menus */
+.nav-dropdown-panel {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-panel,
+.nav-dropdown:focus-within .nav-dropdown-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Drawer & Modal animations */
+.drawer-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+
+.drawer-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer-panel {
+  transform: translateX(100%);
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.drawer-backdrop.is-open .drawer-panel {
+  transform: translateX(0);
+}
+
+.mobile-drawer-panel {
+  transform: translateX(-100%);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.drawer-backdrop.is-open .mobile-drawer-panel {
+  transform: translateX(0);
+}
+
+.modal-panel {
+  opacity: 0;
+  transform: translateY(14px) scale(0.98);
+  transition: opacity 0.26s ease, transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.drawer-backdrop.is-open .modal-panel {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Toast notification */
+.toast-item {
+  animation: toastIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Review card transition */
+.review-stage {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.review-stage.is-swapping {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Wavy primary-blue title underline with scroll-draw animation */
+.section-rule {
+  width: 124px;
+  height: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-rule svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.section-rule path {
+  fill: none;
+  stroke: #4f9cf9;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-dasharray: 145;
+  stroke-dashoffset: 145;
+  transition: stroke-dashoffset 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.section-rule.is-drawn path {
+  stroke-dashoffset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-rule path {
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+}
+
+/* Soft organic river-pebble shapes matching reference blobs */
+.review-blob {
+  border-radius: 54% 46% 48% 52% / 48% 56% 44% 52%;
+  transition: border-radius 0.8s ease;
+}
+
+.review-blob-dot {
+  border-radius: 44% 56% 52% 48% / 58% 42% 58% 42%;
+}
+
+.organic-tank-shape {
+  border-radius: 62% 38% 58% 42% / 46% 56% 44% 54%;
+}
+
+.organic-cat-left {
+  border-radius: 54% 46% 43% 57% / 58% 54% 46% 42%;
+}
+
+.organic-cat-right {
+  border-radius: 43% 57% 54% 46% / 52% 60% 40% 48%;
+}
+
+/* Floating product pedestal card silhouette */
+.pedestal-card-shell {
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.group:hover .pedestal-card-shell {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -12px rgba(11, 18, 16, 0.12);
+}
+
+/* Minimal hairline 2x2 crosshair dividers */
+.crosshair-grid > * {
+  border-color: #e2e5df;
+}
+
+/* Navbar active & hover blue underline */
+.nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #404040;
+  transition: color 0.2s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  border-radius: 9999px;
+  background-color: #4f9cf9;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover,
+.nav-link:focus-visible,
+.nav-link.is-active {
+  color: #0b1210;
+}
+
+.nav-link.is-active {
+  font-weight: 600;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-dropdown:hover > .nav-link::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Rapid, calm water-inspired page & scroll animations */
+@keyframes pageFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main,
+body > section:first-of-type {
+  animation: pageFadeRise 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tactile micro-press on buttons and CTAs */
+a[class*="rounded-"],
+button[class*="rounded-"] {
+  transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+  transition-duration: 0.18s;
+}
+
+a[class*="rounded-"]:active,
+button[class*="rounded-"]:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main,
+  body > section:first-of-type {
+    animation: none;
+  }
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Scrollbar polish inside drawers */
+.thin-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5d0;
+  border-radius: 9999px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb:hover {
+  background: #aab2aa;
+}
+
+/* Filter pill active indicator */
+.filter-tab {
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.filter-tab.is-active {
+  background-color: #0b1210;
+  color: #ffffff;
+  border-color: #0b1210;
+}
+
+/* Back to top visibility */
+#back-to-top {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+#back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
