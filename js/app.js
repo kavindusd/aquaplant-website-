@@ -903,13 +903,93 @@
       showToast('Shopping bag cleared', 'neutral');
     });
 
+    // Custom Date & Topic Picker Controls for Consultation Form
+    const initConsultationPickers = () => {
+      const dateBtn = document.getElementById('consult-date-btn');
+      const dateMenu = document.getElementById('consult-date-menu');
+      const dateInput = document.getElementById('consult-date-value');
+      const dateLabel = document.getElementById('consult-date-label');
+
+      const topicBtn = document.getElementById('consult-topic-btn');
+      const topicMenu = document.getElementById('consult-topic-menu');
+      const topicInput = document.getElementById('consult-topic-value');
+      const topicLabel = document.getElementById('consult-topic-label');
+
+      if (dateMenu && dateBtn && dateInput && dateLabel) {
+        const days = Array.from({ length: 10 }, (_, i) => {
+          const d = new Date();
+          d.setDate(d.getDate() + i + 1);
+          const iso = d.toISOString().slice(0, 10);
+          const friendly =
+            i === 0
+              ? `Tomorrow (${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })})`
+              : d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+          return { iso, friendly };
+        });
+
+        dateMenu.innerHTML = days
+          .map(
+            (day) =>
+              `<button type="button" data-date-option="${day.iso}" data-date-label="${escapeHtml(day.friendly)}" class="flex w-full items-center justify-between rounded-[6px] px-3 py-2 text-left text-[13px] hover:bg-mist">
+                <span>${escapeHtml(day.friendly)}</span>
+                <span class="text-[11px] text-neutral-400">${day.iso}</span>
+              </button>`
+          )
+          .join('');
+
+        dateBtn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          topicMenu?.classList.add('hidden');
+          dateMenu.classList.toggle('hidden');
+        });
+
+        dateMenu.addEventListener('click', (ev) => {
+          const opt = ev.target.closest('[data-date-option]');
+          if (!opt) return;
+          dateInput.value = opt.dataset.dateOption;
+          dateLabel.textContent = opt.dataset.dateLabel;
+          dateBtn.classList.remove('text-neutral-400');
+          dateBtn.classList.add('text-ink', 'font-medium');
+          dateMenu.classList.add('hidden');
+        });
+      }
+
+      if (topicBtn && topicMenu && topicInput && topicLabel) {
+        topicBtn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          dateMenu?.classList.add('hidden');
+          topicMenu.classList.toggle('hidden');
+        });
+
+        topicMenu.addEventListener('click', (ev) => {
+          const opt = ev.target.closest('[data-topic-option]');
+          if (!opt) return;
+          topicInput.value = opt.dataset.topicOption;
+          topicLabel.textContent = opt.dataset.topicOption;
+          topicMenu.classList.add('hidden');
+        });
+      }
+
+      document.addEventListener('click', () => {
+        dateMenu?.classList.add('hidden');
+        topicMenu?.classList.add('hidden');
+      });
+    };
+    initConsultationPickers();
+
     // Consultation booking form (demo -> also saves into Admin DB consultations list)
     document.getElementById('consultation-form')?.addEventListener('submit', async (e) => {
       e.preventDefault();
       const name = e.target.elements.name?.value?.trim() || 'Guest';
       const phone = e.target.elements.phone?.value?.trim() || '';
-      const date = e.target.elements.date?.value || new Date().toISOString().slice(0, 10);
+      const date = e.target.elements.date?.value || '';
       const topic = e.target.elements.topic?.value || 'New Tank Setup';
+
+      if (!date) {
+        showToast('Please choose a preferred date', 'neutral');
+        document.getElementById('consult-date-menu')?.classList.remove('hidden');
+        return;
+      }
 
       if (window.AQUA_DB) {
         const db = await window.AQUA_DB.fetchCatalog();
@@ -926,7 +1006,16 @@
       }
 
       e.target.reset();
-      showToast(`Thanks ${name}! Consultation requested${date ? ` for ${date}` : ''}.`);
+      const dateLabel = document.getElementById('consult-date-label');
+      const dateBtn = document.getElementById('consult-date-btn');
+      const topicLabel = document.getElementById('consult-topic-label');
+      if (dateLabel) dateLabel.textContent = 'Preferred date';
+      if (dateBtn) {
+        dateBtn.classList.add('text-neutral-400');
+        dateBtn.classList.remove('text-ink', 'font-medium');
+      }
+      if (topicLabel) topicLabel.textContent = 'New Tank Setup';
+      showToast(`Thanks ${name}! Consultation requested for ${date}.`);
     });
 
     // Footer contact form (demo)
