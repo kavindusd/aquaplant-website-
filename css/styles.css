@@ -201,9 +201,22 @@ input[type="number"] {
   -moz-appearance: textfield;
 }
 
-/* Uniform date input alignment across mobile iOS/Android browsers */
+/* Uniform date input alignment & strict width clamping on real mobile Safari/Android */
+#consultation-form input,
+#consultation-form select,
+#contact-footer-form input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
 input[type="date"]::-webkit-date-and-time-value {
   text-align: left;
+  margin: 0;
 }
 
 /* Wavy primary-blue title underline with scroll-draw animation */
