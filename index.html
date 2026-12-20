@@ -342,13 +342,16 @@
 
             <form id="consultation-form" class="mt-5 grid w-full max-w-xs grid-cols-1 gap-3 sm:max-w-none sm:grid-cols-2">
               <input type="text" name="name" required placeholder="Your name"
-                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
               <input type="tel" name="phone" required placeholder="Phone or WhatsApp"
-                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
-              <input type="date" name="date" required aria-label="Preferred date"
-                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-neutral-700 outline-none transition focus:border-blue-400" />
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-blue-400" />
+              <div class="flex h-[42px] w-full min-w-0 items-center overflow-hidden rounded-[6px] border border-white/20 bg-white">
+                <input type="text" name="date" required placeholder="Preferred date" aria-label="Preferred date"
+                  onfocus="this.type='date'" onblur="if(!this.value)this.type='text'"
+                  class="h-full w-full min-w-0 appearance-none border-0 bg-transparent px-3.5 py-2.5 text-[13px] text-ink outline-none placeholder:text-neutral-400" />
+              </div>
               <select name="topic" aria-label="Consultation topic"
-                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 text-[13px] text-ink outline-none transition focus:border-blue-400">
+                class="h-[42px] w-full min-w-0 appearance-none rounded-[6px] border border-white/20 bg-white px-3.5 py-2.5 text-[13px] leading-tight text-ink outline-none transition focus:border-blue-400">
                 <option value="New Tank Setup">New Tank Setup</option>
                 <option value="Plant Selection">Plant Selection</option>
                 <option value="Maintenance & Care">Maintenance &amp; Care</option>
